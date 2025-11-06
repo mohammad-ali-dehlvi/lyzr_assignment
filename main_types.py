@@ -5,10 +5,10 @@ from typing import List
 from pydantic import BaseModel
 
 class AppointmentType(str, Enum):
+    special="Specialist Consultation"
     consultation="General Consultation"
     followup="Follow-up"
     physical="Physical Exam"
-    special="Specialist Consultation"
 
 class EventTypeCollection(BaseModel):
     uid: str
